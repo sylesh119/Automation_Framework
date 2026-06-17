@@ -28,7 +28,7 @@ public class BaseClass {
 	public Logger logger;
 	public Properties prop;
 
-	@BeforeClass(groups= {"Regression", "Sanity", "Master", })
+	@BeforeClass(groups= {"Regression", "Sanity", "Master",})
 	@Parameters({ "os", "browser" })
 	public void setup(String os, String br) throws IOException {
 		
